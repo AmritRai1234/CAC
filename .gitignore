@@ -1,0 +1,5 @@
+build/
+*.o
+*.a
+data/emerging-all.rules
+data/emerging-all.rules.tar.gz
